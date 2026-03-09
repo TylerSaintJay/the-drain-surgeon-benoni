@@ -1,0 +1,72 @@
+{
+    "brand": {
+        "name": "The Drain Surgeon Benoni",
+        "slogan": "\"No job too deep, too dark, or too dirty\"",
+        "logo": "/logo.png",
+        "colors": {
+            "primary": "#D11B1B",
+            "secondary": "#000000",
+            "accent": "#9F1818"
+        }
+    },
+    "contact": {
+        "phone": "+27 10 085 1918",
+        "email": "benoni@drainsurgeon.co.za",
+        "address": "Unit 8, 1 Hartshorne street, Rynfield, Benoni, 1501, South Africa"
+    },
+    "services": [
+        {
+            "title": "Burst Pipes & Leak Detection",
+            "description": "Expert leak detection and rapid response for burst pipes to minimize water damage.",
+            "category": "Plumbing",
+            "icon": "Search",
+            "highlight": true
+        },
+        {
+            "title": "Geyser & Hot Water",
+            "description": "24/7 geyser repairs, thermal element replacement, and solar geyser installations.",
+            "category": "Energy",
+            "icon": "Flame",
+            "dark": true
+        },
+        {
+            "title": "Drain & Sewer Services",
+            "description": "High-pressure jetting, CCTV drain inspections, and mechanical unblocking.",
+            "category": "Drainage",
+            "icon": "Droplets"
+        },
+        {
+            "title": "Emergency Plumbing",
+            "description": "30-60 minute response time for all urgent plumbing disasters across Benoni.",
+            "category": "Emergency",
+            "icon": "Clock"
+        },
+        {
+            "title": "Water Delivery & Infrastructure",
+            "description": "Potable bulk water delivery, automated backup systems, and specialized filtration.",
+            "category": "Water",
+            "icon": "Wrench",
+            "accent": true
+        }
+    ],
+    "testimonials": [
+        {
+            "name": "Sarah Jenkins",
+            "text": "They came out to assess our pipes with a camera inspection... their service was absolutely lovely from start to finish. They were professional, punctual, and explained everything clearly.",
+            "location": "Benoni",
+            "rating": 5
+        },
+        {
+            "name": "David Mokoena",
+            "text": "The thermal leak detection saved us thousands in unnecessary renovations. Highly recommend The Drain Surgeon Benoni.",
+            "location": "Benoni",
+            "rating": 5
+        },
+        {
+            "name": "Liezel van der Merwe",
+            "text": "Excellent service and friendly staff. Thank you for assisting on a Sunday. Best plumbers in SA.",
+            "location": "Benoni",
+            "rating": 5
+        }
+    ]
+}
